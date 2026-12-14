@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_gasoline_data_print",
+  "source_file": "sas with sql calculate.sas",
+  "source_blob_sha": "03f6a878b6332e5057c6334204f5802ca065935e",
+  "source_commit": "092a34b74198c0efc3b9dc02e759d6f0b6ab951d",
+  "notes": "Lines 1-10 of the script (DATA step with nested DO loops + PROC PRINT), unmodified; the trailing PROC SQL step is not included."
+}
